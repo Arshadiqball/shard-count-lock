@@ -1,0 +1,5 @@
+{
+  "spec": "design shard count 4",
+  "anchor": "shard count",
+  "draft": "Use a shard count of 4."
+}
